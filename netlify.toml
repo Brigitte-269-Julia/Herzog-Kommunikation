@@ -1,0 +1,25 @@
+[build]
+  publish = "."
+
+# Alte WordPress-Adressen auf die neue Seite umleiten
+[[redirects]]
+  from = "/herzog-kommunikation-landing-page/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"

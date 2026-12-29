@@ -18,6 +18,18 @@
   <!-- Adobe Fonts: Hier die Zeile aus deinem Adobe-Fonts-Webprojekt einfügen, z. B.
        <link rel="stylesheet" href="https://use.typekit.net/abc1234.css"> -->
   <link rel="stylesheet" href="/css/style.css">
+  <style>
+    /* Laufband mit den Schwerpunkten */
+    .band-track{display:flex;width:max-content;animation:band 45s linear infinite}
+    .band-item{flex:none;padding-right:.3em}
+    @keyframes band{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+    @media (max-width:700px){.band{font-size:20px !important;padding:16px 0 !important}}
+    @media (prefers-reduced-motion:reduce){
+      .band{white-space:normal !important;padding-left:32px !important;padding-right:32px !important}
+      .band-track{animation:none;width:auto}
+      .band-item+.band-item{display:none}
+    }
+  </style>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
@@ -53,8 +65,8 @@
 </section>
 
 <!-- Marquee strip -->
-<div aria-hidden="true" style="background: #111184; color: #FFFFFF; overflow: hidden; white-space: nowrap; padding: 22px 0; font-family: neue-haas-grotesk-display, 'Inter Tight', sans-serif; font-weight: 900; font-size: 28px; letter-spacing: -0.01em">
-<span style="padding-left: 32px">Storytelling <span style="opacity: 0.6">✦</span> Fachtexte <span style="opacity: 0.6">✦</span> Leichte Sprache <span style="opacity: 0.6">✦</span> Broschüren <span style="opacity: 0.6">✦</span> Newsletter <span style="opacity: 0.6">✦</span> Social Media <span style="opacity: 0.6">✦</span> Websites mit KI <span style="opacity: 0.6">✦</span> Korrektorat <span style="opacity: 0.6">✦</span> Websites</span>
+<div class="band" aria-hidden="true" style="background: #111184; color: #FFFFFF; overflow: hidden; white-space: nowrap; padding: 22px 0; font-family: neue-haas-grotesk-display, 'Inter Tight', sans-serif; font-weight: 900; font-size: 28px; letter-spacing: -0.01em">
+<div class="band-track"><span class="band-item">Storytelling <span style="opacity: 0.6">✦</span> Fachtexte <span style="opacity: 0.6">✦</span> Leichte Sprache <span style="opacity: 0.6">✦</span> Broschüren <span style="opacity: 0.6">✦</span> Newsletter <span style="opacity: 0.6">✦</span> Social Media <span style="opacity: 0.6">✦</span> Websites mit KI <span style="opacity: 0.6">✦</span> Korrektorat <span style="opacity: 0.6">✦</span> Websites <span style="opacity: 0.6">✦</span> </span><span class="band-item">Storytelling <span style="opacity: 0.6">✦</span> Fachtexte <span style="opacity: 0.6">✦</span> Leichte Sprache <span style="opacity: 0.6">✦</span> Broschüren <span style="opacity: 0.6">✦</span> Newsletter <span style="opacity: 0.6">✦</span> Social Media <span style="opacity: 0.6">✦</span> Websites mit KI <span style="opacity: 0.6">✦</span> Korrektorat <span style="opacity: 0.6">✦</span> Websites <span style="opacity: 0.6">✦</span> </span></div>
 </div>
 
 <!-- Leistungen -->
